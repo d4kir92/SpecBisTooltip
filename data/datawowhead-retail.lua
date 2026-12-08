@@ -12,7 +12,7 @@ if SpecBisTooltip:GetBisPool() == "RETAIL" then
     end
 end
 
--- DATA FROM: 04.11.2026
+-- DATA FROM: 08.12.2026
 if SpecBisTooltip:GetBisPool() == "RETAIL" then
     BIS["RETAIL"] = {}
     BIS["RETAIL"]["DEATHKNIGHT"] = {}
@@ -1809,6 +1809,7 @@ if SpecBisTooltip:GetBisPool() == "RETAIL" then
             [270164] = {"npc;drop=267077", "S"},
             [270167] = {"npc;drop=252959", "A"},
             [280835] = {"npc;drop=267861", "A"},
+            [250255] = {"npc;drop=237415", "A"},
             [250215] = {"npc;drop=234649", "A"},
             [250214] = {"npc;drop=245912", "A"},
             [270169] = {"npc;drop=24239", "A"},
@@ -1818,7 +1819,6 @@ if SpecBisTooltip:GetBisPool() == "RETAIL" then
             [273796] = {"npc;drop=259445", "B"},
             [273649] = {"npc;drop=136160", "B"},
             [250248] = {"npc;drop=248710", "B"},
-            [250255] = {"npc;drop=237415", "B"},
             [241340] = {"spell;created=1230885", "B"},
             [245829] = {"spell;created=1253219", "B"},
             [250254] = {"npc;drop=243028", "C"},

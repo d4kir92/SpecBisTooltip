@@ -12,7 +12,7 @@ if SpecBisTooltip:GetBisPool() == "RETAIL" then
     end
 end
 
--- DATA FROM: 08.12.2026
+-- DATA FROM: 11.12.2026
 if SpecBisTooltip:GetBisPool() == "RETAIL" then
     BIS["RETAIL"] = {}
     BIS["RETAIL"]["DEATHKNIGHT"] = {}

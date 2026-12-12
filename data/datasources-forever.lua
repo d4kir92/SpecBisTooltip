@@ -7,11 +7,12 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
     end
 end
 
--- SOURCE FROM: 22.11.2026
+-- SOURCE FROM: 11.12.2026
 if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
     function SpecBisTooltip:TranslationenUS()
         s["item:contained=13247"] = {"Quartermaster Zigris' Footlocker", ""}
         s["item:contained=21528"] = {"Colossal Bag of Loot", ""}
+        s["npc;drop=10184"] = {"Onyxia", ""}
         s["npc;drop=10268"] = {"Gizrul the Slavener", ""}
         s["npc;drop=10363"] = {"General Drakkisath", ""}
         s["npc;drop=10393"] = {"Skul", "Stratholme"}
@@ -25,12 +26,16 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=10506"] = {"Kirtonos the Herald", "Scholomance"}
         s["npc;drop=10516"] = {"The Unforgiven", "Stratholme"}
         s["npc;drop=10584"] = {"Urok Doomhowl", ""}
+        s["npc;drop=10808"] = {"Timmy the Cruel", "Stratholme"}
+        s["npc;drop=10809"] = {"Stonespine", "Stratholme"}
         s["npc;drop=10812"] = {"Grand Crusader Dathrohan", "Stratholme"}
         s["npc;drop=10899"] = {"Goraluk Anvilcrack <Blackhand Legion Armorsmith>", ""}
         s["npc;drop=10901"] = {"Lorekeeper Polkelt", "Scholomance"}
         s["npc;drop=10997"] = {"Cannon Master Willey", "Stratholme"}
         s["npc;drop=11261"] = {"Doctor Theolen Krastinov <The Butcher>", "Scholomance"}
         s["npc;drop=11447"] = {"Mushgog", "Feralas"}
+        s["npc;drop=11457"] = {"Wildspawn Hellcaller", "Dire Maul"}
+        s["npc;drop=11486"] = {"Prince Tortheldrin", "Dire Maul"}
         s["npc;drop=11488"] = {"Illyanna Ravenoak", "Dire Maul"}
         s["npc;drop=11490"] = {"Zevrim Thornhoof", "Dire Maul"}
         s["npc;drop=11496"] = {"Immol'thar", "Dire Maul"}
@@ -53,11 +58,22 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=16042"] = {"Lord Valthalak", ""}
         s["npc;drop=16061"] = {"Instructor Razuvious", "Naxxramas"}
         s["npc;drop=1853"] = {"Darkmaster Gandling", "Scholomance"}
+        s["npc;drop=203138"] = {"Anvilrage Overseer", "Searing Gorge"}
         s["npc;drop=221943"] = {"Hazzas", "The Temple of Atal'Hakkar"}
         s["npc;drop=247206"] = {"Impaan the Imprisoner", ""}
         s["npc;drop=247207"] = {"Blackmaw Behemoth", ""}
         s["npc;drop=247412"] = {"Mopes", ""}
+        s["npc;drop=249787"] = {"Anara Chillwind <Priestess of the Eclipse>", "Hyjal Summit"}
+        s["npc;drop=249790"] = {"Bandalar, Summit Guardian", "Hyjal Summit"}
+        s["npc;drop=250070"] = {"Old Gloomlurker", "Hyjal Summit"}
+        s["npc;drop=250074"] = {"Tracker Stillwind", "Hyjal Summit"}
+        s["npc;drop=250077"] = {"Kathris", "Hyjal Summit"}
+        s["npc;drop=250081"] = {"Vaelorian <The Sightless>", "Hyjal Summit"}
+        s["npc;drop=253861"] = {"Elder Minderel", "Hyjal Summit"}
+        s["npc;drop=257638"] = {"Sylvestris Dusksong", "Hyjal Summit"}
         s["npc;drop=258152"] = {"Blackmaw Spearfisher", ""}
+        s["npc;drop=259904"] = {"Elder Tangleclaw", "The Barrow Deeps"}
+        s["npc;drop=259907"] = {"Amethrax", "The Barrow Deeps"}
         s["npc;drop=261812"] = {"Thunderhoof", ""}
         s["npc;drop=262299"] = {"Eastgrotto Gorilla", ""}
         s["npc;drop=5722"] = {"Hazzas", "The Temple of Atal'Hakkar"}
@@ -75,8 +91,11 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=9236"] = {"Shadow Hunter Vosh'gajin", ""}
         s["npc;drop=9568"] = {"Overlord Wyrmthalak", ""}
         s["npc;drop=9736"] = {"Quartermaster Zigris <Bloodaxe Legion>", ""}
+        s["npc;sold=12777"] = {"Captain Dirgehammer <Armor Quartermaster>", "Stormwind City"}
         s["npc;sold=12782"] = {"Captain O'Neal <Weapons Quartermaster>", "Stormwind City"}
+        s["npc;sold=12792"] = {"Lady Palanseer <Armor Quartermaster>", "Orgrimmar"}
         s["npc;sold=13217"] = {"Thanthaldis Snowgleam <Stormpike Supply Officer>", "Alterac Mountains"}
+        s["npc;sold=14581"] = {"Sergeant Thunderhorn <Weapons Quartermaster>", "Orgrimmar"}
         s["npc;sold=14754"] = {"Kelm Hargunth <Warsong Supply Officer>", "The Barrens"}
         s["npc;sold=15126"] = {"Rutherford Twing <Defilers Supply Officer>", "Arathi Highlands"}
         s["npc;sold=15127"] = {"Samuel Hawke <League of Arathor Supply Officer>", "Arathi Highlands"}
@@ -97,6 +116,7 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=5944"] = {"In Dreams", ""}
         s["quest;reward=7488"] = {"Lethtendris's Web", ""}
         s["quest;reward=7499"] = {"Codex of Defense", ""}
+        s["quest;reward=7501"] = {"The Light and How To Swing It", ""}
         s["quest;reward=7502"] = {"Harnessing Shadows", ""}
         s["quest;reward=7504"] = {"Holy Bologna: What the Light Won't Tell You", ""}
         s["quest;reward=7506"] = {"The Emerald Dream...", ""}
@@ -109,6 +129,7 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=8272"] = {"Hero of the Frostwolf", ""}
         s["quest;reward=84147"] = {"An Earnest Proposition", ""}
         s["quest;reward=84150"] = {"An Earnest Proposition", ""}
+        s["quest;reward=84151"] = {"An Earnest Proposition", ""}
         s["quest;reward=84152"] = {"An Earnest Proposition", ""}
         s["quest;reward=84157"] = {"An Earnest Proposition", ""}
         s["quest;reward=84160"] = {"An Earnest Proposition", ""}
@@ -125,9 +146,11 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=8655"] = {"Avenger's Greaves", ""}
         s["quest;reward=8802"] = {"The Savior of Kalimdor", ""}
         s["quest;reward=89015"] = {"Deadliest Catch", ""}
+        s["quest;reward=89053"] = {"Your Final Reward", ""}
         s["quest;reward=8906"] = {"An Earnest Proposition", ""}
         s["quest;reward=8910"] = {"An Earnest Proposition", ""}
         s["quest;reward=8949"] = {"Falrin's Vendetta", ""}
+        s["quest;reward=8952"] = {"Anthion's Parting Words", ""}
         s["quest;reward=8956"] = {"Anthion's Parting Words", ""}
         s["quest;reward=9004"] = {"Saving the Best for Last", ""}
         s["quest;reward=9006"] = {"Saving the Best for Last", ""}
@@ -163,8 +186,10 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["spell;created=18454"] = {"Gloves of Spell Mastery", "CRAFTING"}
         s["spell;created=18456"] = {"Truefaith Vestments", "CRAFTING"}
         s["spell;created=18457"] = {"Robe of the Archmage", "CRAFTING"}
+        s["spell;created=19079"] = {"Stormshroud Armor", "CRAFTING"}
         s["spell;created=19080"] = {"Warbear Woolies", "CRAFTING"}
         s["spell;created=19084"] = {"Devilsaur Gauntlets", "CRAFTING"}
+        s["spell;created=19090"] = {"Stormshroud Shoulders", "CRAFTING"}
         s["spell;created=19097"] = {"Devilsaur Leggings", "CRAFTING"}
         s["spell;created=21160"] = {"Eye of Sulfuras", ""}
         s["spell;created=22866"] = {"Belt of the Archmage", "CRAFTING"}
@@ -191,11 +216,15 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=10506"] = {"Kirtonos der Herold", "Scholomance"}
         s["npc;drop=10516"] = {"Der Unverziehene", "Stratholme"}
         s["npc;drop=10584"] = {"Urok Schreckensbote", ""}
+        s["npc;drop=10808"] = {"Timmy der Grausame", "Stratholme"}
+        s["npc;drop=10809"] = {"Steinbuckel", "Stratholme"}
         s["npc;drop=10812"] = {"Oberster Kreuzzügler Dathrohan", "Stratholme"}
         s["npc;drop=10899"] = {"Goraluk Hammerbruch <Rüstungsschmied der Blackhand-Legion>", ""}
         s["npc;drop=10901"] = {"Hüter des Wissens Polkelt", "Scholomance"}
         s["npc;drop=10997"] = {"Kanonenmeister Willey", "Stratholme"}
         s["npc;drop=11261"] = {"Doktor Theolen Krastinov <Der Schlächter>", "Scholomance"}
+        s["npc;drop=11457"] = {"Höllenrufer der Wildhufe", "Düsterbruch"}
+        s["npc;drop=11486"] = {"Prinz Tortheldrin", "Düsterbruch"}
         s["npc;drop=11488"] = {"Illyanna Rabeneiche", "Düsterbruch"}
         s["npc;drop=11490"] = {"Zevrim Dornhuf", "Düsterbruch"}
         s["npc;drop=11496"] = {"Immol'thar", "Düsterbruch"}
@@ -212,11 +241,22 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=15989"] = {"Saphiron", "Naxxramas"}
         s["npc;drop=16061"] = {"Instrukteur Razuvious", "Naxxramas"}
         s["npc;drop=1853"] = {"Dunkelmeister Gandling", "Scholomance"}
+        s["npc;drop=203138"] = {"Vorarbeiter der Zorneshämmer", "Sengende Schlucht"}
         s["npc;drop=221943"] = {"Hazzas", "Der Tempel von Atal'Hakkar"}
         s["npc;drop=247206"] = {"Impaan der Kerkermeister", ""}
         s["npc;drop=247207"] = {"Behemoth des Schwarzschlunds", ""}
         s["npc;drop=247412"] = {"Miesepeter", ""}
+        s["npc;drop=249787"] = {"[Anara Chillwind]", ""}
+        s["npc;drop=249790"] = {"[Bandalar, Summit Guardian]", ""}
+        s["npc;drop=250070"] = {"[Old Gloomlurker]", ""}
+        s["npc;drop=250074"] = {"[Tracker Stillwind]", ""}
+        s["npc;drop=250077"] = {"[Kathris]", ""}
+        s["npc;drop=250081"] = {"[Vaelorian]", ""}
+        s["npc;drop=253861"] = {"[Elder Minderel]", ""}
+        s["npc;drop=257638"] = {"[Sylvestris Dusksong]", ""}
         s["npc;drop=258152"] = {"Speerfischer des Schwarzschlunds", ""}
+        s["npc;drop=259904"] = {"[Elder Tangleclaw]", ""}
+        s["npc;drop=259907"] = {"[Amethrax]", ""}
         s["npc;drop=262299"] = {"Gorilla der Ostgrotte", ""}
         s["npc;drop=5722"] = {"Hazzas", "Der Tempel von Atal'Hakkar"}
         s["npc;drop=7524"] = {"Gepeinigter Hochgeborener", "Winterspring"}
@@ -233,8 +273,11 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=9236"] = {"Schattenjägerin Vosh'gajin", ""}
         s["npc;drop=9568"] = {"Oberanführer Wyrmthalak", ""}
         s["npc;drop=9736"] = {"Rüstmeister Zigris <Blutaxtlegion>", ""}
+        s["npc;sold=12777"] = {"Captain Dirgehammer <Rüstmeister für Rüstungen>", "Sturmwind"}
         s["npc;sold=12782"] = {"Captain O'Neal <Rüstmeister für Waffen>", "Sturmwind"}
+        s["npc;sold=12792"] = {"Lady Palanseer <Rüstmeisterin für Rüstungen>", "Orgrimmar"}
         s["npc;sold=13217"] = {"Thanthaldis Snowgleam <Stormpike-Versorgungsoffizier>", "Alteracgebirge"}
+        s["npc;sold=14581"] = {"Sergeant Thunderhorn <Rüstmeister für Waffen>", "Orgrimmar"}
         s["npc;sold=14754"] = {"Kelm Hargunth <Warsongversorgungsoffizier>", "Brachland"}
         s["npc;sold=15126"] = {"Rutherford Twing <Versorgungsoffizier der Entweihten>", "Arathihochland"}
         s["npc;sold=15127"] = {"Samuel Hawke <Versorgungsoffizier des Bundes von Arathor>", "Arathihochland"}
@@ -253,6 +296,7 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=5944"] = {"In den Träumen", ""}
         s["quest;reward=7488"] = {"Lethtendris' Netz", ""}
         s["quest;reward=7499"] = {"Kodex der Verteidigung", ""}
+        s["quest;reward=7501"] = {"Vom Licht und wie man es schwingt", ""}
         s["quest;reward=7502"] = {"Schatten einspannen", ""}
         s["quest;reward=7504"] = {"Heiliger Fleischklops: Was das Licht Dir nicht erzählt", ""}
         s["quest;reward=7506"] = {"Der Smaragdgrüne Traum", ""}
@@ -265,6 +309,7 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=8272"] = {"Held der Frostwolf", ""}
         s["quest;reward=84147"] = {"Ein aufrichtiges Angebot", ""}
         s["quest;reward=84150"] = {"Ein aufrichtiges Angebot", ""}
+        s["quest;reward=84151"] = {"Ein aufrichtiges Angebot", ""}
         s["quest;reward=84152"] = {"Ein aufrichtiges Angebot", ""}
         s["quest;reward=84157"] = {"Ein aufrichtiges Angebot", ""}
         s["quest;reward=84160"] = {"Ein aufrichtiges Angebot", ""}
@@ -281,9 +326,11 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=8655"] = {"Schienbeinschützer des Rächers", ""}
         s["quest;reward=8802"] = {"Der Retter von Kalimdor", ""}
         s["quest;reward=89015"] = {"Der tödlichste Fang", ""}
+        s["quest;reward=89053"] = {"Eure abschließende Belohnung", ""}
         s["quest;reward=8906"] = {"Ein aufrichtiges Angebot", ""}
         s["quest;reward=8910"] = {"Ein aufrichtiges Angebot", ""}
         s["quest;reward=8949"] = {"Falrins Rachefeldzug", ""}
+        s["quest;reward=8952"] = {"Anthions Abschiedsworte", ""}
         s["quest;reward=8956"] = {"Anthions Abschiedsworte", ""}
         s["quest;reward=9004"] = {"Das Beste gibt's zum Schluss", ""}
         s["quest;reward=9006"] = {"Das Beste gibt's zum Schluss", ""}
@@ -319,8 +366,10 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["spell;created=18454"] = {"Handschuhe der Zauberbeherrschung", "CRAFTING"}
         s["spell;created=18456"] = {"Trachten des wahren Glaubens", "CRAFTING"}
         s["spell;created=18457"] = {"Robe des Erzmagiers", "CRAFTING"}
+        s["spell;created=19079"] = {"Sturmschleierrüstung", "CRAFTING"}
         s["spell;created=19080"] = {"Kriegsbärenwollwäsche", "CRAFTING"}
         s["spell;created=19084"] = {"Teufelssaurierstulpen", "CRAFTING"}
+        s["spell;created=19090"] = {"Sturmschleierschultern", "CRAFTING"}
         s["spell;created=19097"] = {"Teufelssauriergamaschen", "CRAFTING"}
         s["spell;created=21160"] = {"Auge von Sulfuras", ""}
         s["spell;created=22866"] = {"Gürtel des Erzmagiers", "CRAFTING"}
@@ -348,11 +397,15 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=10506"] = {"Kirtonos el Heraldo", "Scholomance"}
         s["npc;drop=10516"] = {"El imperdonable", "Stratholme"}
         s["npc;drop=10584"] = {"Urok Aullapocalipsis", ""}
+        s["npc;drop=10808"] = {"Timmy el Cruel", "Stratholme"}
+        s["npc;drop=10809"] = {"Pidrespina", "Stratholme"}
         s["npc;drop=10812"] = {"Gran Cruzado Dathrohan", "Stratholme"}
         s["npc;drop=10899"] = {"Goraluk Yunquegrieta <Forjador de armaduras de la Legión Puño Negro>", ""}
         s["npc;drop=10901"] = {"Tradicionalista Polkelt", "Scholomance"}
         s["npc;drop=10997"] = {"Cañonero Jefe Willey", "Stratholme"}
         s["npc;drop=11261"] = {"Doctor Theolen Krastinov <El carnicero>", "Scholomance"}
+        s["npc;drop=11457"] = {"Clamainferno Mala Hierba", "La Masacre"}
+        s["npc;drop=11486"] = {"Príncipe Tortheldrin", "La Masacre"}
         s["npc;drop=11488"] = {"Illyanna Roblecuervo", "La Masacre"}
         s["npc;drop=11490"] = {"Zevrim Pezuñahendida", "La Masacre"}
         s["npc;drop=11496"] = {"Immol'thar", "La Masacre"}
@@ -367,10 +420,21 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=15742"] = {"Coloso de Ashi", "Silithus"}
         s["npc;drop=15817"] = {"General de brigada qiraji Pax-lish", "Tanaris"}
         s["npc;drop=1853"] = {"Maestro oscuro Gandling", "Scholomance"}
+        s["npc;drop=203138"] = {"Sobrestante Yunque Colérico", "La Garganta de Fuego"}
         s["npc;drop=221943"] = {"Hazzas", "El Templo de Atal'Hakkar"}
         s["npc;drop=247206"] = {"Diapaan el Diabólico", ""}
         s["npc;drop=247207"] = {"Behemoth Faucenegra", ""}
         s["npc;drop=247412"] = {"Tristón", ""}
+        s["npc;drop=249787"] = {"[Anara Chillwind]", ""}
+        s["npc;drop=249790"] = {"[Bandalar, Summit Guardian]", ""}
+        s["npc;drop=250070"] = {"[Old Gloomlurker]", ""}
+        s["npc;drop=250074"] = {"[Tracker Stillwind]", ""}
+        s["npc;drop=250077"] = {"[Kathris]", ""}
+        s["npc;drop=250081"] = {"[Vaelorian]", ""}
+        s["npc;drop=253861"] = {"[Elder Minderel]", ""}
+        s["npc;drop=257638"] = {"[Sylvestris Dusksong]", ""}
+        s["npc;drop=259904"] = {"[Elder Tangleclaw]", ""}
+        s["npc;drop=259907"] = {"[Amethrax]", ""}
         s["npc;drop=261812"] = {"Pezuña Trueno", ""}
         s["npc;drop=5722"] = {"Hazzas", "El Templo de Atal'Hakkar"}
         s["npc;drop=7524"] = {"Altonato angustioso", "Cuna del Invierno"}
@@ -387,8 +451,11 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=9236"] = {"Cazador de las Sombras Vosh'gajin", ""}
         s["npc;drop=9568"] = {"Señor supremo Vermiothalak", ""}
         s["npc;drop=9736"] = {"Intendente Zigris <Legión Hacha de Sangre>", ""}
+        s["npc;sold=12777"] = {"Capitán Plañiazote <Intendente de armaduras>", "Ciudad de Ventormenta"}
         s["npc;sold=12782"] = {"Capitán O'Neal <Intendente de armas>", "Ciudad de Ventormenta"}
+        s["npc;sold=12792"] = {"Lady Palanseer <Intendente de armaduras>", "Orgrimmar"}
         s["npc;sold=13217"] = {"Thanthaldis Brillaneve <Oficial de suministros Pico Tormenta>", "Montañas de Alterac"}
+        s["npc;sold=14581"] = {"Sargento Tronacuerno <Intendente de armas>", "Orgrimmar"}
         s["npc;sold=14754"] = {"Kelm Hargunth <Oficial de suministros Grito de Guerra>", "Los Baldíos"}
         s["npc;sold=15126"] = {"Rutherford Twing <Oficial de suministros de los Rapiñadores>", "Tierras Altas de Arathi"}
         s["npc;sold=15127"] = {"Samuel Halcón <Oficial de suministros de la Liga de Arathor>", "Tierras Altas de Arathi"}
@@ -408,6 +475,7 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=5944"] = {"En sueños", ""}
         s["quest;reward=7488"] = {"La Membrana de Lethtendris", ""}
         s["quest;reward=7499"] = {"Códice de Defensa", ""}
+        s["quest;reward=7501"] = {"La Luz y cómo alterarla", ""}
         s["quest;reward=7502"] = {"Controlar las Sombras", ""}
         s["quest;reward=7504"] = {"Sagrada Bologna: lo que la Luz nunca te dirá", ""}
         s["quest;reward=7506"] = {"El Sueño Esmeralda", ""}
@@ -420,6 +488,7 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=8272"] = {"Héroe de Lobo Gélido", ""}
         s["quest;reward=84147"] = {"Una propuesta seria", ""}
         s["quest;reward=84150"] = {"Una propuesta seria", ""}
+        s["quest;reward=84151"] = {"Una propuesta seria", ""}
         s["quest;reward=84152"] = {"Una propuesta seria", ""}
         s["quest;reward=84157"] = {"Una propuesta seria", ""}
         s["quest;reward=84160"] = {"Una propuesta seria", ""}
@@ -436,9 +505,11 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=8655"] = {"Las grebas de vengador", ""}
         s["quest;reward=8802"] = {"El salvador de Kalimdor", ""}
         s["quest;reward=89015"] = {"La captura más mortífera", ""}
+        s["quest;reward=89053"] = {"Tu recompensa final", ""}
         s["quest;reward=8906"] = {"Una propuesta seria", ""}
         s["quest;reward=8910"] = {"Una propuesta seria", ""}
         s["quest;reward=8949"] = {"La vendetta de Falrin", ""}
+        s["quest;reward=8952"] = {"La despedida de Anthion", ""}
         s["quest;reward=8956"] = {"La despedida de Anthion", ""}
         s["quest;reward=9004"] = {"Guardar lo mejor para el final", ""}
         s["quest;reward=9006"] = {"Guardar lo mejor para el final", ""}
@@ -474,8 +545,10 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["spell;created=18454"] = {"Guantes de maestría en hechizos", "CRAFTING"}
         s["spell;created=18456"] = {"Vestimentas de la fe verdadera", "CRAFTING"}
         s["spell;created=18457"] = {"Toga del archimago", "CRAFTING"}
+        s["spell;created=19079"] = {"Armadura velotormenta", "CRAFTING"}
         s["spell;created=19080"] = {"Ropa interior de oso de guerra", "CRAFTING"}
         s["spell;created=19084"] = {"Guanteletes de devilsaurio", "CRAFTING"}
+        s["spell;created=19090"] = {"Hombreras velotormenta", "CRAFTING"}
         s["spell;created=19097"] = {"Leotardos de devilsaurio", "CRAFTING"}
         s["spell;created=21160"] = {"Ojo de Sulfuras", ""}
         s["spell;created=22866"] = {"Cinturón del archimago", "CRAFTING"}
@@ -506,11 +579,15 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=10506"] = {"Kirtonos le Héraut", "Scholomance"}
         s["npc;drop=10516"] = {"Le Condamné", "Stratholme"}
         s["npc;drop=10584"] = {"Urok Hurleruine", ""}
+        s["npc;drop=10808"] = {"Timmy le Cruel", "Stratholme"}
+        s["npc;drop=10809"] = {"Echine-de-pierre", "Stratholme"}
         s["npc;drop=10812"] = {"Grand croisé Dathrohan", "Stratholme"}
         s["npc;drop=10899"] = {"Goraluk Anvilcrack <Fabricant d'armures de la légion Blackhand>", ""}
         s["npc;drop=10901"] = {"Gardien du savoir Polkelt", "Scholomance"}
         s["npc;drop=10997"] = {"Maître canonnier Willey", "Stratholme"}
         s["npc;drop=11261"] = {"Docteur Theolen Krastinov <Le Boucher>", "Scholomance"}
+        s["npc;drop=11457"] = {"Invocateur infernal Follengeance", "Hache-tripes"}
+        s["npc;drop=11486"] = {"Prince Tortheldrin", "Hache-tripes"}
         s["npc;drop=11488"] = {"Illyanna Ravenoak", "Hache-tripes"}
         s["npc;drop=11490"] = {"Zevrim Thornhoof", "Hache-tripes"}
         s["npc;drop=11496"] = {"Immol'thar", "Hache-tripes"}
@@ -529,11 +606,22 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=16042"] = {"Seigneur Valthalak", ""}
         s["npc;drop=16061"] = {"Instructeur Razuvious", "Naxxramas"}
         s["npc;drop=1853"] = {"Sombre Maître Gandling", "Scholomance"}
+        s["npc;drop=203138"] = {"Surveillant ragenclume", "Gorge des Vents brûlants"}
         s["npc;drop=221943"] = {"Hazzas", "Le temple d'Atal'Hakkar"}
         s["npc;drop=247206"] = {"Diablaan l'Enfermeur", ""}
         s["npc;drop=247207"] = {"Béhémoth noiregueule", ""}
         s["npc;drop=247412"] = {"Broie-du-noir", ""}
+        s["npc;drop=249787"] = {"[Anara Chillwind]", ""}
+        s["npc;drop=249790"] = {"[Bandalar, Summit Guardian]", ""}
+        s["npc;drop=250070"] = {"[Old Gloomlurker]", ""}
+        s["npc;drop=250074"] = {"[Tracker Stillwind]", ""}
+        s["npc;drop=250077"] = {"[Kathris]", ""}
+        s["npc;drop=250081"] = {"[Vaelorian]", ""}
+        s["npc;drop=253861"] = {"[Elder Minderel]", ""}
+        s["npc;drop=257638"] = {"[Sylvestris Dusksong]", ""}
         s["npc;drop=258152"] = {"Harponneur noiregueule", ""}
+        s["npc;drop=259904"] = {"[Elder Tangleclaw]", ""}
+        s["npc;drop=259907"] = {"[Amethrax]", ""}
         s["npc;drop=261812"] = {"Sabot-Tonnerre", ""}
         s["npc;drop=262299"] = {"Gorille de la grotte de l'Est", ""}
         s["npc;drop=5722"] = {"Hazzas", "Le temple d'Atal'Hakkar"}
@@ -551,8 +639,11 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=9236"] = {"Chasseresse des ombres Vosh'gajin", ""}
         s["npc;drop=9568"] = {"Seigneur Wyrmthalak", ""}
         s["npc;drop=9736"] = {"Intendant Zigris <Légion Bloodaxe>", ""}
+        s["npc;sold=12777"] = {"Capitaine Dirgehammer <Intendant des armures>", "Hurlevent"}
         s["npc;sold=12782"] = {"Capitaine O'Neal <Intendant des armes>", "Hurlevent"}
+        s["npc;sold=12792"] = {"Dame Palanseer <Intendant des armures>", "Orgrimmar"}
         s["npc;sold=13217"] = {"Thanthaldis Snowgleam <Officier de ravitaillement foudrepique>", "Montagnes d'Alterac"}
+        s["npc;sold=14581"] = {"Sergent Thunderhorn <Intendant des armes>", "Orgrimmar"}
         s["npc;sold=14754"] = {"Kelm Hargunth <Officier de ravitaillement chanteguerre>", "Les Tarides"}
         s["npc;sold=15126"] = {"Rutherford Twing <Officier de ravitaillement des Profanateurs>", "Hautes-terres Arathies"}
         s["npc;sold=15127"] = {"Samuel Hawke <Officier de ravitallement, Ligue d'Arathor>", "Hautes-terres Arathies"}
@@ -572,6 +663,7 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=5944"] = {"En rêves", ""}
         s["quest;reward=7488"] = {"Le filet de Lethtendris", ""}
         s["quest;reward=7499"] = {"Le codex de défense", ""}
+        s["quest;reward=7501"] = {"La lumière et comment l'altérer", ""}
         s["quest;reward=7502"] = {"Contrôler les ombres", ""}
         s["quest;reward=7504"] = {"Sainte Bolognaise : Ce que la lumière ne vous dit pas", ""}
         s["quest;reward=7506"] = {"Le Rêve d'Emeraude…", ""}
@@ -584,6 +676,7 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=8272"] = {"Héros des Loups-de-Givre", ""}
         s["quest;reward=84147"] = {"Une proposition sérieuse", ""}
         s["quest;reward=84150"] = {"Une proposition sérieuse", ""}
+        s["quest;reward=84151"] = {"Une proposition sérieuse", ""}
         s["quest;reward=84152"] = {"[An Earnest Proposition]", ""}
         s["quest;reward=84157"] = {"Une proposition sérieuse", ""}
         s["quest;reward=84160"] = {"Une proposition sérieuse", ""}
@@ -600,9 +693,11 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=8655"] = {"Les grèves du Vengeur", ""}
         s["quest;reward=8802"] = {"Le sauveur de Kalimdor", ""}
         s["quest;reward=89015"] = {"Prise mortelle", ""}
+        s["quest;reward=89053"] = {"Votre récompense finale", ""}
         s["quest;reward=8906"] = {"Une proposition sérieuse", ""}
         s["quest;reward=8910"] = {"Une proposition sérieuse", ""}
         s["quest;reward=8949"] = {"La vendetta de Falrin", ""}
+        s["quest;reward=8952"] = {"Les adieux d'Anthion", ""}
         s["quest;reward=8956"] = {"Les adieux d'Anthion", ""}
         s["quest;reward=9004"] = {"Garder le meilleur pour la fin", ""}
         s["quest;reward=9006"] = {"Garder le meilleur pour la fin", ""}
@@ -638,8 +733,10 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["spell;created=18454"] = {"Gants de maîtrise magique", "CRAFTING"}
         s["spell;created=18456"] = {"Habit de vraie foi", "CRAFTING"}
         s["spell;created=18457"] = {"Robe de l'archimage", "CRAFTING"}
+        s["spell;created=19079"] = {"Armure tempétueuse", "CRAFTING"}
         s["spell;created=19080"] = {"Jambières de l'ours de guerre", "CRAFTING"}
         s["spell;created=19084"] = {"Gantelets diablosaures", "CRAFTING"}
+        s["spell;created=19090"] = {"Epaulières tempétueuses", "CRAFTING"}
         s["spell;created=19097"] = {"Jambières diablosaures", "CRAFTING"}
         s["spell;created=21160"] = {"Oeil de Sulfuras", ""}
         s["spell;created=22866"] = {"Ceinture de l'archimage", "CRAFTING"}
@@ -657,8 +754,19 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
     end
 
     function SpecBisTooltip:TranslationitIT()
+        s["npc;drop=249787"] = {"[Anara Chillwind]", ""}
+        s["npc;drop=249790"] = {"[Bandalar, Summit Guardian]", ""}
+        s["npc;drop=250070"] = {"[Old Gloomlurker]", ""}
+        s["npc;drop=250074"] = {"[Tracker Stillwind]", ""}
+        s["npc;drop=250077"] = {"[Kathris]", ""}
+        s["npc;drop=250081"] = {"[Vaelorian]", ""}
+        s["npc;drop=253861"] = {"[Elder Minderel]", ""}
+        s["npc;drop=257638"] = {"[Sylvestris Dusksong]", ""}
+        s["npc;drop=259904"] = {"[Elder Tangleclaw]", ""}
+        s["npc;drop=259907"] = {"[Amethrax]", ""}
         s["quest;reward=84147"] = {"[An Earnest Proposition]", ""}
         s["quest;reward=84150"] = {"[An Earnest Proposition]", ""}
+        s["quest;reward=84151"] = {"[An Earnest Proposition]", ""}
         s["quest;reward=84152"] = {"[An Earnest Proposition]", ""}
         s["quest;reward=84157"] = {"[An Earnest Proposition]", ""}
         s["quest;reward=84160"] = {"[An Earnest Proposition]", ""}
@@ -666,12 +774,14 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=84181"] = {"[Anthion's Parting Words]", ""}
         s["quest;reward=84197"] = {"[Saving the Best for Last]", ""}
         s["quest;reward=89015"] = {"[Deadliest Catch]", ""}
+        s["quest;reward=89053"] = {"[Your Final Reward]", ""}
         s["quest;reward=92065"] = {"[Blackmaw Reclamation]", ""}
     end
 
     function SpecBisTooltip:TranslationkoKR()
         s["item:contained=13247"] = {"병참장교 지그리스의 사물함", ""}
         s["item:contained=21528"] = {"거대괴수의 전리품 가방", ""}
+        s["npc;drop=10184"] = {"오닉시아", ""}
         s["npc;drop=10268"] = {"흉포한 기즈룰", ""}
         s["npc;drop=10363"] = {"사령관 드라키사스", ""}
         s["npc;drop=10393"] = {"스컬", "스트라솔름"}
@@ -685,12 +795,16 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=10506"] = {"사자 키르토노스", "스칼로맨스"}
         s["npc;drop=10516"] = {"용서받지 못한 자", "스트라솔름"}
         s["npc;drop=10584"] = {"우로크 둠하울", ""}
+        s["npc;drop=10808"] = {"잔혹한 티미", "스트라솔름"}
+        s["npc;drop=10809"] = {"뾰족바위", "스트라솔름"}
         s["npc;drop=10812"] = {"십자군사령관 다스로한", "스트라솔름"}
         s["npc;drop=10899"] = {"고랄루크 앤빌크랙 <검은손 부대 갑옷제작자>", ""}
         s["npc;drop=10901"] = {"현자 폴켈트", "스칼로맨스"}
         s["npc;drop=10997"] = {"포병대장 윌리", "스트라솔름"}
         s["npc;drop=11261"] = {"학자 테올렌 크라스티노브 <도살자>", "스칼로맨스"}
         s["npc;drop=11447"] = {"머쉬고그", "페랄라스"}
+        s["npc;drop=11457"] = {"야생혈족 지옥소환사", "혈투의 전장"}
+        s["npc;drop=11486"] = {"왕자 토르텔드린", "혈투의 전장"}
         s["npc;drop=11488"] = {"일샨나 레이븐오크", "혈투의 전장"}
         s["npc;drop=11490"] = {"제브림 쏜후프", "혈투의 전장"}
         s["npc;drop=11496"] = {"이몰타르", "혈투의 전장"}
@@ -713,11 +827,22 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=16042"] = {"군주 발타라크", ""}
         s["npc;drop=16061"] = {"훈련교관 라주비어스", "낙스라마스"}
         s["npc;drop=1853"] = {"암흑스승 간들링", "스칼로맨스"}
+        s["npc;drop=203138"] = {"성난모루단 감독관", "이글거리는 협곡"}
         s["npc;drop=221943"] = {"Hazzas", "아탈학카르 신전"}
         s["npc;drop=247206"] = {"간수 임판", ""}
         s["npc;drop=247207"] = {"검은아귀 거수", ""}
         s["npc;drop=247412"] = {"모페스", ""}
+        s["npc;drop=249787"] = {"[Anara Chillwind]", ""}
+        s["npc;drop=249790"] = {"[Bandalar, Summit Guardian]", ""}
+        s["npc;drop=250070"] = {"[Old Gloomlurker]", ""}
+        s["npc;drop=250074"] = {"[Tracker Stillwind]", ""}
+        s["npc;drop=250077"] = {"[Kathris]", ""}
+        s["npc;drop=250081"] = {"[Vaelorian]", ""}
+        s["npc;drop=253861"] = {"[Elder Minderel]", ""}
+        s["npc;drop=257638"] = {"[Sylvestris Dusksong]", ""}
         s["npc;drop=258152"] = {"검은아귀 작살잡이", ""}
+        s["npc;drop=259904"] = {"[Elder Tangleclaw]", ""}
+        s["npc;drop=259907"] = {"[Amethrax]", ""}
         s["npc;drop=261812"] = {"천둥발굽", ""}
         s["npc;drop=5722"] = {"하자스", "아탈학카르 신전"}
         s["npc;drop=7524"] = {"고통받는 명가의 원혼", "여명의 설원"}
@@ -734,8 +859,11 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=9236"] = {"어둠사냥꾼 보쉬가진", ""}
         s["npc;drop=9568"] = {"대군주 웜타라크", ""}
         s["npc;drop=9736"] = {"병참장교 지그리스 <도끼 부대>", ""}
+        s["npc;sold=12777"] = {"대장 더지해머 <방어구 병참장교>", "스톰윈드"}
         s["npc;sold=12782"] = {"대장 오닐 <무기 병참장교>", "스톰윈드"}
+        s["npc;sold=12792"] = {"여군주 팔란시어 <방어구 병참장교>", "오그리마"}
         s["npc;sold=13217"] = {"산살디스 스노우글림 <스톰파이크 병참장교>", "알터랙 산맥"}
+        s["npc;sold=14581"] = {"하사관 썬더혼 <무기 병참장교>", "오그리마"}
         s["npc;sold=14754"] = {"켈름 하건스 <전쟁노래 병참장교>", "불모의 땅"}
         s["npc;sold=15126"] = {"러더퍼드 트윙 <파멸단 병참장교>", "아라시 고원"}
         s["npc;sold=15127"] = {"사무엘 호키 <아라소르 연맹 병참장교>", "아라시 고원"}
@@ -756,6 +884,7 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=5944"] = {"탤런의 꿈", ""}
         s["quest;reward=7488"] = {"레스텐드리스의 그물", ""}
         s["quest;reward=7499"] = {"방어의 고서", ""}
+        s["quest;reward=7501"] = {"빛과 정의에 관하여", ""}
         s["quest;reward=7502"] = {"지배의 그림자", ""}
         s["quest;reward=7504"] = {"성스러운 볼로냐: 빛이 알려주지 않는 것들", ""}
         s["quest;reward=7506"] = {"에메랄드의 꿈...", ""}
@@ -768,6 +897,7 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=8272"] = {"서리늑대의 영웅", ""}
         s["quest;reward=84147"] = {"진지한 제안", ""}
         s["quest;reward=84150"] = {"[An Earnest Proposition]", ""}
+        s["quest;reward=84151"] = {"[An Earnest Proposition]", ""}
         s["quest;reward=84152"] = {"[An Earnest Proposition]", ""}
         s["quest;reward=84157"] = {"[An Earnest Proposition]", ""}
         s["quest;reward=84160"] = {"[An Earnest Proposition]", ""}
@@ -784,9 +914,11 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=8655"] = {"응징의 경갑", ""}
         s["quest;reward=8802"] = {"칼림도어의 구세주", ""}
         s["quest;reward=89015"] = {"죽음의 미끼", ""}
+        s["quest;reward=89053"] = {"[Your Final Reward]", ""}
         s["quest;reward=8906"] = {"진지한 제안", ""}
         s["quest;reward=8910"] = {"진지한 제안", ""}
         s["quest;reward=8949"] = {"팔린의 피의 복수", ""}
+        s["quest;reward=8952"] = {"[Anthion's Parting Words]", ""}
         s["quest;reward=8956"] = {"안시온의 작별 인사", ""}
         s["quest;reward=9004"] = {"은혜의 보답", ""}
         s["quest;reward=9006"] = {"[Saving the Best for Last]", ""}
@@ -822,8 +954,10 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["spell;created=18454"] = {"주문 전문화 장갑", "CRAFTING"}
         s["spell;created=18456"] = {"신앙의 예복", "CRAFTING"}
         s["spell;created=18457"] = {"대마법사의 로브", "CRAFTING"}
+        s["spell;created=19079"] = {"폭풍안개 갑옷", "CRAFTING"}
         s["spell;created=19080"] = {"전투곰 다리보호구", "CRAFTING"}
         s["spell;created=19084"] = {"데빌사우루스 건틀릿", "CRAFTING"}
+        s["spell;created=19090"] = {"폭풍안개 어깨보호구", "CRAFTING"}
         s["spell;created=19097"] = {"데빌사우루스 다리보호구", "CRAFTING"}
         s["spell;created=21160"] = {"설퍼라스의 눈", ""}
         s["spell;created=22866"] = {"대마법사의 허리띠", "CRAFTING"}
@@ -855,12 +989,16 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=10506"] = {"Kirtonos, o Arauto", "Scolomântia"}
         s["npc;drop=10516"] = {"O Imperdoável", "Stratholme"}
         s["npc;drop=10584"] = {"Urok Uivo-da-ruína", ""}
+        s["npc;drop=10808"] = {"Tico, o Cruel", "Stratholme"}
+        s["npc;drop=10809"] = {"Petrespáduas", "Stratholme"}
         s["npc;drop=10812"] = {"Grão-Cruzado Dathrohan", "Stratholme"}
         s["npc;drop=10899"] = {"Goraluk Rachadastra <Ferreiro de Armaduras da Mão Negra>", ""}
         s["npc;drop=10901"] = {"Erudito Pulquério", "Scolomântia"}
         s["npc;drop=10997"] = {"Mestre de Canhões Gualter", "Stratholme"}
         s["npc;drop=11261"] = {"Doutor Theolen Krastinov <O Carniceiro>", "Scolomântia"}
         s["npc;drop=11447"] = {"Papagog", "Feralas"}
+        s["npc;drop=11457"] = {"Infernarauto Criasselvagem", "Gládio Cruel"}
+        s["npc;drop=11486"] = {"Príncipe Tortheldrin", "Gládio Cruel"}
         s["npc;drop=11488"] = {"Illyanna Corvalho", "Gládio Cruel"}
         s["npc;drop=11490"] = {"Zevrim Cascardo", "Gládio Cruel"}
         s["npc;drop=11496"] = {"Immol'thar", "Gládio Cruel"}
@@ -878,9 +1016,20 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=16042"] = {"Lorde Valthalak", ""}
         s["npc;drop=16061"] = {"Instrutor Razúvio", "Naxxramas"}
         s["npc;drop=1853"] = {"Umbromestre Gandling", "Scolomântia"}
+        s["npc;drop=203138"] = {"Feitor Furiadastra", "Garganta Abrasadora"}
         s["npc;drop=221943"] = {"Hazzas", "Templo de Atal'Hakkar"}
         s["npc;drop=247206"] = {"Diabraan, o Diabrisionador", ""}
         s["npc;drop=247207"] = {"Beemote Bocanera", ""}
+        s["npc;drop=249787"] = {"[Anara Chillwind]", ""}
+        s["npc;drop=249790"] = {"[Bandalar, Summit Guardian]", ""}
+        s["npc;drop=250070"] = {"[Old Gloomlurker]", ""}
+        s["npc;drop=250074"] = {"[Tracker Stillwind]", ""}
+        s["npc;drop=250077"] = {"[Kathris]", ""}
+        s["npc;drop=250081"] = {"[Vaelorian]", ""}
+        s["npc;drop=253861"] = {"[Elder Minderel]", ""}
+        s["npc;drop=257638"] = {"[Sylvestris Dusksong]", ""}
+        s["npc;drop=259904"] = {"[Elder Tangleclaw]", ""}
+        s["npc;drop=259907"] = {"[Amethrax]", ""}
         s["npc;drop=261812"] = {"Casco do Trovão", ""}
         s["npc;drop=5722"] = {"Hazzas", "Templo de Atal'Hakkar"}
         s["npc;drop=7524"] = {"Altaneiro Angustiado", "Hibérnia"}
@@ -897,8 +1046,11 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=9236"] = {"Caçadora Sombria Vosh'gajin", ""}
         s["npc;drop=9568"] = {"Lorde Supremo Wyrmthalak", ""}
         s["npc;drop=9736"] = {"Intendente Zigris <Legião do Machado Sangrento>", ""}
+        s["npc;sold=12777"] = {"Capitão Martelúgubre <Intendente de Armaduras>", "Ventobravo"}
         s["npc;sold=12782"] = {"Capitão O'Neal <Intendente de Armas>", "Ventobravo"}
+        s["npc;sold=12792"] = {"Lady Palanseer <Intendente de Armaduras>", "Orgrimmar"}
         s["npc;sold=13217"] = {"Tantaldis Cintilaneve <Oficial Intendente de Lançatroz>", "Montanhas de Alterac"}
+        s["npc;sold=14581"] = {"Sargento Chifre Troante <Intendente de Armas>", "Orgrimmar"}
         s["npc;sold=14754"] = {"Kelm Hargunth <Oficial Intendente do Brado Guerreiro>", "Sertões"}
         s["npc;sold=15126"] = {"Rutherford Twing <Oficial Intendente dos Profanadores>", "Planalto Arathi"}
         s["npc;sold=15127"] = {"Samuel Hawke <Oficial Intendente da Liga de Arathor>", "Planalto Arathi"}
@@ -918,6 +1070,7 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=5944"] = {"No mundo dos sonhos", ""}
         s["quest;reward=7488"] = {"A teia de Letendris", ""}
         s["quest;reward=7499"] = {"Códice de Defesa", ""}
+        s["quest;reward=7501"] = {"A Luz e Como Ativá-la", ""}
         s["quest;reward=7502"] = {"Sombras Agrilhoantes", ""}
         s["quest;reward=7504"] = {"Caçarolas: O Que a Luz Não lhe Contará", ""}
         s["quest;reward=7506"] = {"O Sonho Esmeralda...", ""}
@@ -930,6 +1083,7 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=8272"] = {"Herói dos Lobo do Gelo", ""}
         s["quest;reward=84147"] = {"[An Earnest Proposition]", ""}
         s["quest;reward=84150"] = {"[An Earnest Proposition]", ""}
+        s["quest;reward=84151"] = {"Uma proposta honesta", ""}
         s["quest;reward=84152"] = {"[An Earnest Proposition]", ""}
         s["quest;reward=84157"] = {"Uma proposta honesta", ""}
         s["quest;reward=84160"] = {"Uma proposta honesta", ""}
@@ -946,9 +1100,11 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=8655"] = {"Grevas do Vingador", ""}
         s["quest;reward=8802"] = {"O salvador de Kalimdor", ""}
         s["quest;reward=89015"] = {"Pesca mortal", ""}
+        s["quest;reward=89053"] = {"Sua última recompensa", ""}
         s["quest;reward=8906"] = {"Uma proposta honesta", ""}
         s["quest;reward=8910"] = {"Uma proposta honesta", ""}
         s["quest;reward=8949"] = {"A vendeta de Falrin", ""}
+        s["quest;reward=8952"] = {"[Anthion's Parting Words]", ""}
         s["quest;reward=8956"] = {"As últimas palavras de Anthion", ""}
         s["quest;reward=9004"] = {"Deixando o melhor para o final", ""}
         s["quest;reward=9006"] = {"Deixando o melhor para o final", ""}
@@ -984,8 +1140,10 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["spell;created=18454"] = {"Luvas de Maestria em Feitiçaria", "CRAFTING"}
         s["spell;created=18456"] = {"Vestimenta da Fé Verdadeira", "CRAFTING"}
         s["spell;created=18457"] = {"Veste do Arquimago", "CRAFTING"}
+        s["spell;created=19079"] = {"Armadura do Véu da Tempestade", "CRAFTING"}
         s["spell;created=19080"] = {"Bermuda de Urso de Guerra", "CRAFTING"}
         s["spell;created=19084"] = {"Manoplas de Demossauro", "CRAFTING"}
+        s["spell;created=19090"] = {"Omoplatas do Véu da Tempestade", "CRAFTING"}
         s["spell;created=19097"] = {"Perneiras de Demossauro", "CRAFTING"}
         s["spell;created=21160"] = {"Olho de Sulfuras", ""}
         s["spell;created=22866"] = {"Cinto do Arquimago", "CRAFTING"}
@@ -1005,6 +1163,7 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
     function SpecBisTooltip:TranslationruRU()
         s["item:contained=13247"] = {"Сундучок интенданта Зигриса", ""}
         s["item:contained=21528"] = {"Огромный мешок с награбленным", ""}
+        s["npc;drop=10184"] = {"Ониксия", ""}
         s["npc;drop=10268"] = {"Гизрул Поработитель", ""}
         s["npc;drop=10363"] = {"Генерал Драккисат", ""}
         s["npc;drop=10393"] = {"Череп", "Стратхольм"}
@@ -1018,12 +1177,16 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=10506"] = {"Киртонос Глашатай", "Некроситет"}
         s["npc;drop=10516"] = {"Непрощенный", "Стратхольм"}
         s["npc;drop=10584"] = {"Аррок Смертный Вопль", ""}
+        s["npc;drop=10808"] = {"Тайлер", "Стратхольм"}
+        s["npc;drop=10809"] = {"Каменный Гребень", "Стратхольм"}
         s["npc;drop=10812"] = {"Верховный рыцарь Датрохан", "Стратхольм"}
         s["npc;drop=10899"] = {"Горалук Треснувшая Наковальня <Бронник легиона Чернорука>", ""}
         s["npc;drop=10901"] = {"Сказитель Полкелт", "Некроситет"}
         s["npc;drop=10997"] = {"Мастер-канонир Вилли", "Стратхольм"}
         s["npc;drop=11261"] = {"Доктор Теолен Крастинов <Мясник>", "Некроситет"}
         s["npc;drop=11447"] = {"Мушгог", "Фералас"}
+        s["npc;drop=11457"] = {"Призыватель огня из племени Исчадий Природы", "Забытый Город"}
+        s["npc;drop=11486"] = {"Принц Тортелдрин", "Забытый Город"}
         s["npc;drop=11488"] = {"Иллиана Воронья Ольха", "Забытый Город"}
         s["npc;drop=11490"] = {"Зеврим Терновое Копыто", "Забытый Город"}
         s["npc;drop=11496"] = {"Бессмер'тер", "Забытый Город"}
@@ -1046,11 +1209,22 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=16042"] = {"Лорд Вальтхалак", ""}
         s["npc;drop=16061"] = {"Инструктор Разувиус", "Наксрамас"}
         s["npc;drop=1853"] = {"Темный магистр Гандлинг", "Некроситет"}
+        s["npc;drop=203138"] = {"Надзиратель из клана Ярости Горна", "Тлеющее ущелье"}
         s["npc;drop=221943"] = {"Hazzas", "Храм Атал'Хаккара"}
         s["npc;drop=247206"] = {"Бесаан Бесноватый", ""}
         s["npc;drop=247207"] = {"Исполин из клана Черночревов", ""}
         s["npc;drop=247412"] = {"Куксь", ""}
+        s["npc;drop=249787"] = {"[Anara Chillwind]", ""}
+        s["npc;drop=249790"] = {"[Bandalar, Summit Guardian]", ""}
+        s["npc;drop=250070"] = {"[Old Gloomlurker]", ""}
+        s["npc;drop=250074"] = {"[Tracker Stillwind]", ""}
+        s["npc;drop=250077"] = {"[Kathris]", ""}
+        s["npc;drop=250081"] = {"[Vaelorian]", ""}
+        s["npc;drop=253861"] = {"[Elder Minderel]", ""}
+        s["npc;drop=257638"] = {"[Sylvestris Dusksong]", ""}
         s["npc;drop=258152"] = {"Гарпунщик из клана Черночревов", ""}
+        s["npc;drop=259904"] = {"[Elder Tangleclaw]", ""}
+        s["npc;drop=259907"] = {"[Amethrax]", ""}
         s["npc;drop=261812"] = {"Громокопыт", ""}
         s["npc;drop=5722"] = {"Хаззас", "Храм Атал'Хаккара"}
         s["npc;drop=7524"] = {"Тоскующая высокорожденная", "Зимние Ключи"}
@@ -1067,8 +1241,11 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=9236"] = {"Темная охотница Вос'гаджин", ""}
         s["npc;drop=9568"] = {"Властитель Змейталак", ""}
         s["npc;drop=9736"] = {"Интендант Зигрис <Легион Кровавого Топора>", ""}
+        s["npc;sold=12777"] = {"Капитан Сокрушающий Молот <Начальник снабжения доспехами>", "Штормград"}
         s["npc;sold=12782"] = {"Капитан О'Нил <Начальник снабжения оружием>", "Штормград"}
+        s["npc;sold=12792"] = {"Леди Палансиэр <Начальник снабжения доспехами>", "Оргриммар"}
         s["npc;sold=13217"] = {"Тантальдис Снегоблеск <Снабженец клана Грозовой Вершины>", "Альтеракские горы"}
+        s["npc;sold=14581"] = {"Сержант Громовой Рог <Начальник снабжения оружием>", "Оргриммар"}
         s["npc;sold=14754"] = {"Кельм Харгюнт <Снабженец Песни Войны>", "Степи"}
         s["npc;sold=15126"] = {"Резерфорд Оттяжка <Снабженец Осквернителей>", "Нагорье Арати"}
         s["npc;sold=15127"] = {"Самуэль Хок <Снабженец Лиги Аратора>", "Нагорье Арати"}
@@ -1089,6 +1266,7 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=5944"] = {"Во сне", ""}
         s["quest;reward=7488"] = {"Сеть Лефтендрис", ""}
         s["quest;reward=7499"] = {"Кодекс Обороны", ""}
+        s["quest;reward=7501"] = {"Свет и как его раскачать", ""}
         s["quest;reward=7502"] = {"Укрощая тени", ""}
         s["quest;reward=7504"] = {"Святая Болонья: О чем не говорит Свет", ""}
         s["quest;reward=7506"] = {"Изумрудный сон", ""}
@@ -1101,6 +1279,7 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=8272"] = {"Герой Северного Волка", ""}
         s["quest;reward=84147"] = {"Серьезное предложение", ""}
         s["quest;reward=84150"] = {"Серьезное предложение", ""}
+        s["quest;reward=84151"] = {"Серьезное предложение", ""}
         s["quest;reward=84152"] = {"Серьезное предложение", ""}
         s["quest;reward=84157"] = {"Серьезное предложение", ""}
         s["quest;reward=84160"] = {"Серьезное предложение", ""}
@@ -1117,9 +1296,11 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=8655"] = {"Наголенники Мстителя", ""}
         s["quest;reward=8802"] = {"Спаситель Калимдора", ""}
         s["quest;reward=89015"] = {"Смертоносный улов", ""}
+        s["quest;reward=89053"] = {"Последняя награда", ""}
         s["quest;reward=8906"] = {"Серьезное предложение", ""}
         s["quest;reward=8910"] = {"Серьезное предложение", ""}
         s["quest;reward=8949"] = {"Кровная месть Фарлина", ""}
+        s["quest;reward=8952"] = {"Прощальные слова Антиона", ""}
         s["quest;reward=8956"] = {"Прощальные слова Антиона", ""}
         s["quest;reward=9004"] = {"Сладкое – на закуску", ""}
         s["quest;reward=9006"] = {"Сладкое – на закуску", ""}
@@ -1155,8 +1336,10 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["spell;created=18454"] = {"Перчатки Волшебства", "CRAFTING"}
         s["spell;created=18456"] = {"Одеяние Истинной веры", "CRAFTING"}
         s["spell;created=18457"] = {"Одеяние верховного мага", "CRAFTING"}
+        s["spell;created=19079"] = {"Доспех Грозового Покрова", "CRAFTING"}
         s["spell;created=19080"] = {"Короткие штаны боевого медведя", "CRAFTING"}
         s["spell;created=19084"] = {"Рукавицы девизавра", "CRAFTING"}
+        s["spell;created=19090"] = {"Наплечники Грозового Покрова", "CRAFTING"}
         s["spell;created=19097"] = {"Поножи девизавра", "CRAFTING"}
         s["spell;created=21160"] = {"Глаз Сульфураса", ""}
         s["spell;created=22866"] = {"Пояс верховного мага", "CRAFTING"}
@@ -1176,6 +1359,7 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
     function SpecBisTooltip:TranslationzhCN()
         s["item:contained=13247"] = {"军需官兹格雷斯的提箱", ""}
         s["item:contained=21528"] = {"大袋的战利品", ""}
+        s["npc;drop=10184"] = {"奥妮克希亚", ""}
         s["npc;drop=10268"] = {"奴役者基兹鲁尔", ""}
         s["npc;drop=10363"] = {"达基萨斯将军", ""}
         s["npc;drop=10393"] = {"斯库尔", "斯坦索姆"}
@@ -1189,12 +1373,16 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=10506"] = {"传令官基尔图诺斯", "通灵学院"}
         s["npc;drop=10516"] = {"不可宽恕者", "斯坦索姆"}
         s["npc;drop=10584"] = {"乌洛克", ""}
+        s["npc;drop=10808"] = {"残忍的提米", "斯坦索姆"}
+        s["npc;drop=10809"] = {"石脊", "斯坦索姆"}
         s["npc;drop=10812"] = {"大十字军战士达索汉", "斯坦索姆"}
         s["npc;drop=10899"] = {"古拉鲁克 <黑手军团铸甲师>", ""}
         s["npc;drop=10901"] = {"博学者普克尔特", "通灵学院"}
         s["npc;drop=10997"] = {"炮手威利", "斯坦索姆"}
         s["npc;drop=11261"] = {"瑟尔林·卡斯迪诺夫教授 <屠夫>", "通灵学院"}
         s["npc;drop=11447"] = {"姆斯高格", "菲拉斯"}
+        s["npc;drop=11457"] = {"荒野唤魔者", "厄运之槌"}
+        s["npc;drop=11486"] = {"托塞德林王子", "厄运之槌"}
         s["npc;drop=11488"] = {"伊琳娜·暗木", "厄运之槌"}
         s["npc;drop=11490"] = {"瑟雷姆·刺蹄", "厄运之槌"}
         s["npc;drop=11496"] = {"伊莫塔尔", "厄运之槌"}
@@ -1217,10 +1405,21 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=16042"] = {"瓦塔拉克公爵", ""}
         s["npc;drop=16061"] = {"教官拉苏维奥斯", "纳克萨玛斯"}
         s["npc;drop=1853"] = {"黑暗院长加丁", "通灵学院"}
+        s["npc;drop=203138"] = {"Anvilrage Overseer", "灼热峡谷"}
         s["npc;drop=221943"] = {"Hazzas", "阿塔哈卡神庙"}
         s["npc;drop=247206"] = {"狱牢头鬼", ""}
         s["npc;drop=247207"] = {"黑喉巨兽", ""}
         s["npc;drop=247412"] = {"莫普斯", ""}
+        s["npc;drop=249787"] = {"[Anara Chillwind]", ""}
+        s["npc;drop=249790"] = {"[Bandalar, Summit Guardian]", ""}
+        s["npc;drop=250070"] = {"[Old Gloomlurker]", ""}
+        s["npc;drop=250074"] = {"[Tracker Stillwind]", ""}
+        s["npc;drop=250077"] = {"[Kathris]", ""}
+        s["npc;drop=250081"] = {"[Vaelorian]", ""}
+        s["npc;drop=253861"] = {"[Elder Minderel]", ""}
+        s["npc;drop=257638"] = {"[Sylvestris Dusksong]", ""}
+        s["npc;drop=259904"] = {"[Elder Tangleclaw]", ""}
+        s["npc;drop=259907"] = {"[Amethrax]", ""}
         s["npc;drop=261812"] = {"雷蹄", ""}
         s["npc;drop=262299"] = {"东窟大猩猩", ""}
         s["npc;drop=5722"] = {"哈扎斯", "阿塔哈卡神庙"}
@@ -1238,8 +1437,11 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=9236"] = {"暗影猎手沃什加斯", ""}
         s["npc;drop=9568"] = {"维姆萨拉克", ""}
         s["npc;drop=9736"] = {"军需官兹格雷斯 <血斧军团>", ""}
+        s["npc;sold=12777"] = {"戴格哈默中尉 <板甲军需官>", "暴风城"}
         s["npc;sold=12782"] = {"奥尼尔上尉 <武器军需官>", "暴风城"}
+        s["npc;sold=12792"] = {"帕兰蒂尔 <布甲军需官>", "奥格瑞玛"}
         s["npc;sold=13217"] = {"塔萨迪斯·雪光 <雷矛军需官>", "奥特兰克山脉"}
+        s["npc;sold=14581"] = {"军士霍斯·雷角 <武器军需官>", "奥格瑞玛"}
         s["npc;sold=14754"] = {"凯尔姆·哈古斯 <战歌军需官>", "贫瘠之地"}
         s["npc;sold=15126"] = {"卢瑟弗·图恩 <污染者军需官>", "阿拉希高地"}
         s["npc;sold=15127"] = {"萨缪尔·霍克 <阿拉索军需官>", "阿拉希高地"}
@@ -1260,6 +1462,7 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=5944"] = {"在梦中", ""}
         s["quest;reward=7488"] = {"蕾瑟塔蒂丝的网", ""}
         s["quest;reward=7499"] = {"防御宝典", ""}
+        s["quest;reward=7501"] = {"圣光之力", ""}
         s["quest;reward=7502"] = {"束缚之影", ""}
         s["quest;reward=7504"] = {"光明不会告诉你的事情", ""}
         s["quest;reward=7506"] = {"翡翠梦境……", ""}
@@ -1272,6 +1475,7 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=8272"] = {"霜狼英雄", ""}
         s["quest;reward=84147"] = {"[An Earnest Proposition]", ""}
         s["quest;reward=84150"] = {"[An Earnest Proposition]", ""}
+        s["quest;reward=84151"] = {"热心的建议", ""}
         s["quest;reward=84152"] = {"[An Earnest Proposition]", ""}
         s["quest;reward=84157"] = {"热心的建议", ""}
         s["quest;reward=84160"] = {"热心的建议", ""}
@@ -1288,9 +1492,11 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=8655"] = {"复仇者的胫甲", ""}
         s["quest;reward=8802"] = {"卡利姆多的救世主", ""}
         s["quest;reward=89015"] = {"致命捕捞", ""}
+        s["quest;reward=89053"] = {"你的最终奖励", ""}
         s["quest;reward=8906"] = {"热心的建议", ""}
         s["quest;reward=8910"] = {"热心的建议", ""}
         s["quest;reward=8949"] = {"法尔林的复仇", ""}
+        s["quest;reward=8952"] = {"告别安泰恩", ""}
         s["quest;reward=8956"] = {"告别安泰恩", ""}
         s["quest;reward=9004"] = {"最后的奖赏", ""}
         s["quest;reward=9006"] = {"最后的奖赏", ""}
@@ -1326,8 +1532,10 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["spell;created=18454"] = {"法术掌握手套", "CRAFTING"}
         s["spell;created=18456"] = {"信念外衣", "CRAFTING"}
         s["spell;created=18457"] = {"大法师之袍", "CRAFTING"}
+        s["spell;created=19079"] = {"雷暴", "CRAFTING"}
         s["spell;created=19080"] = {"战熊热裤", "CRAFTING"}
         s["spell;created=19084"] = {"魔暴龙皮手套", "CRAFTING"}
+        s["spell;created=19090"] = {"雷暴护肩", "CRAFTING"}
         s["spell;created=19097"] = {"魔暴龙皮护腿", "CRAFTING"}
         s["spell;created=21160"] = {"萨弗拉斯之眼", ""}
         s["spell;created=22866"] = {"大法师腰带", "CRAFTING"}
@@ -1347,6 +1555,7 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
     function SpecBisTooltip:TranslationzhTW()
         s["item:contained=13247"] = {"军需官兹格雷斯的提箱", ""}
         s["item:contained=21528"] = {"大袋的战利品", ""}
+        s["npc;drop=10184"] = {"奥妮克希亚", ""}
         s["npc;drop=10268"] = {"奴役者基兹鲁尔", ""}
         s["npc;drop=10363"] = {"达基萨斯将军", ""}
         s["npc;drop=10393"] = {"斯库尔", "斯坦索姆"}
@@ -1360,12 +1569,16 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=10506"] = {"传令官基尔图诺斯", "通灵学院"}
         s["npc;drop=10516"] = {"不可宽恕者", "斯坦索姆"}
         s["npc;drop=10584"] = {"乌洛克", ""}
+        s["npc;drop=10808"] = {"残忍的提米", "斯坦索姆"}
+        s["npc;drop=10809"] = {"石脊", "斯坦索姆"}
         s["npc;drop=10812"] = {"大十字军战士达索汉", "斯坦索姆"}
         s["npc;drop=10899"] = {"古拉鲁克 <黑手军团铸甲师>", ""}
         s["npc;drop=10901"] = {"博学者普克尔特", "通灵学院"}
         s["npc;drop=10997"] = {"炮手威利", "斯坦索姆"}
         s["npc;drop=11261"] = {"瑟尔林·卡斯迪诺夫教授 <屠夫>", "通灵学院"}
         s["npc;drop=11447"] = {"姆斯高格", "菲拉斯"}
+        s["npc;drop=11457"] = {"荒野唤魔者", "厄运之槌"}
+        s["npc;drop=11486"] = {"托塞德林王子", "厄运之槌"}
         s["npc;drop=11488"] = {"伊琳娜·暗木", "厄运之槌"}
         s["npc;drop=11490"] = {"瑟雷姆·刺蹄", "厄运之槌"}
         s["npc;drop=11496"] = {"伊莫塔尔", "厄运之槌"}
@@ -1388,10 +1601,21 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=16042"] = {"瓦塔拉克公爵", ""}
         s["npc;drop=16061"] = {"教官拉苏维奥斯", "纳克萨玛斯"}
         s["npc;drop=1853"] = {"黑暗院长加丁", "通灵学院"}
+        s["npc;drop=203138"] = {"Anvilrage Overseer", "灼热峡谷"}
         s["npc;drop=221943"] = {"Hazzas", "阿塔哈卡神庙"}
         s["npc;drop=247206"] = {"狱牢头鬼", ""}
         s["npc;drop=247207"] = {"黑喉巨兽", ""}
         s["npc;drop=247412"] = {"莫普斯", ""}
+        s["npc;drop=249787"] = {"[Anara Chillwind]", ""}
+        s["npc;drop=249790"] = {"[Bandalar, Summit Guardian]", ""}
+        s["npc;drop=250070"] = {"[Old Gloomlurker]", ""}
+        s["npc;drop=250074"] = {"[Tracker Stillwind]", ""}
+        s["npc;drop=250077"] = {"[Kathris]", ""}
+        s["npc;drop=250081"] = {"[Vaelorian]", ""}
+        s["npc;drop=253861"] = {"[Elder Minderel]", ""}
+        s["npc;drop=257638"] = {"[Sylvestris Dusksong]", ""}
+        s["npc;drop=259904"] = {"[Elder Tangleclaw]", ""}
+        s["npc;drop=259907"] = {"[Amethrax]", ""}
         s["npc;drop=261812"] = {"雷蹄", ""}
         s["npc;drop=262299"] = {"东窟大猩猩", ""}
         s["npc;drop=5722"] = {"哈扎斯", "阿塔哈卡神庙"}
@@ -1409,8 +1633,11 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["npc;drop=9236"] = {"暗影猎手沃什加斯", ""}
         s["npc;drop=9568"] = {"维姆萨拉克", ""}
         s["npc;drop=9736"] = {"军需官兹格雷斯 <血斧军团>", ""}
+        s["npc;sold=12777"] = {"戴格哈默中尉 <板甲军需官>", "暴风城"}
         s["npc;sold=12782"] = {"奥尼尔上尉 <武器军需官>", "暴风城"}
+        s["npc;sold=12792"] = {"帕兰蒂尔 <布甲军需官>", "奥格瑞玛"}
         s["npc;sold=13217"] = {"塔萨迪斯·雪光 <雷矛军需官>", "奥特兰克山脉"}
+        s["npc;sold=14581"] = {"军士霍斯·雷角 <武器军需官>", "奥格瑞玛"}
         s["npc;sold=14754"] = {"凯尔姆·哈古斯 <战歌军需官>", "贫瘠之地"}
         s["npc;sold=15126"] = {"卢瑟弗·图恩 <污染者军需官>", "阿拉希高地"}
         s["npc;sold=15127"] = {"萨缪尔·霍克 <阿拉索军需官>", "阿拉希高地"}
@@ -1431,6 +1658,7 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=5944"] = {"在梦中", ""}
         s["quest;reward=7488"] = {"蕾瑟塔蒂丝的网", ""}
         s["quest;reward=7499"] = {"防御宝典", ""}
+        s["quest;reward=7501"] = {"圣光之力", ""}
         s["quest;reward=7502"] = {"束缚之影", ""}
         s["quest;reward=7504"] = {"光明不会告诉你的事情", ""}
         s["quest;reward=7506"] = {"翡翠梦境……", ""}
@@ -1443,6 +1671,7 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=8272"] = {"霜狼英雄", ""}
         s["quest;reward=84147"] = {"[An Earnest Proposition]", ""}
         s["quest;reward=84150"] = {"[An Earnest Proposition]", ""}
+        s["quest;reward=84151"] = {"热心的建议", ""}
         s["quest;reward=84152"] = {"[An Earnest Proposition]", ""}
         s["quest;reward=84157"] = {"热心的建议", ""}
         s["quest;reward=84160"] = {"热心的建议", ""}
@@ -1459,9 +1688,11 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["quest;reward=8655"] = {"复仇者的胫甲", ""}
         s["quest;reward=8802"] = {"卡利姆多的救世主", ""}
         s["quest;reward=89015"] = {"致命捕捞", ""}
+        s["quest;reward=89053"] = {"你的最终奖励", ""}
         s["quest;reward=8906"] = {"热心的建议", ""}
         s["quest;reward=8910"] = {"热心的建议", ""}
         s["quest;reward=8949"] = {"法尔林的复仇", ""}
+        s["quest;reward=8952"] = {"告别安泰恩", ""}
         s["quest;reward=8956"] = {"告别安泰恩", ""}
         s["quest;reward=9004"] = {"最后的奖赏", ""}
         s["quest;reward=9006"] = {"最后的奖赏", ""}
@@ -1497,8 +1728,10 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         s["spell;created=18454"] = {"法术掌握手套", "CRAFTING"}
         s["spell;created=18456"] = {"信念外衣", "CRAFTING"}
         s["spell;created=18457"] = {"大法师之袍", "CRAFTING"}
+        s["spell;created=19079"] = {"雷暴", "CRAFTING"}
         s["spell;created=19080"] = {"战熊热裤", "CRAFTING"}
         s["spell;created=19084"] = {"魔暴龙皮手套", "CRAFTING"}
+        s["spell;created=19090"] = {"雷暴护肩", "CRAFTING"}
         s["spell;created=19097"] = {"魔暴龙皮护腿", "CRAFTING"}
         s["spell;created=21160"] = {"萨弗拉斯之眼", ""}
         s["spell;created=22866"] = {"大法师腰带", "CRAFTING"}

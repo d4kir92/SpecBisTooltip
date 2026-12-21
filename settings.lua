@@ -241,6 +241,7 @@ function SpecBisTooltip:InitSettings()
 
 	sbt_settings:SuspendLayout()
 	sbt_settings:AddSearch()
+	sbt_settings:AddDiscordFooter("https://discord.gg/SvfCbfZDKp")
 	sbt_settings:AddCategory({
 		["label"] = "LID_GENERAL",
 		["search"] = "GENERAL",

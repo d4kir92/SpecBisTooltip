@@ -1,7 +1,7 @@
--- By D4KiR
 local _, SpecBisTooltip = ...
 local ICON = SpecBisTooltip:GetAddonIcon()
-local DEFAULT_WIDTH = 600
+local DEFAULT_WIDTH = 700
+local MIN_WIDTH = 580
 local DEFAULT_HEIGHT = 600
 local WHATSNEW_SINCE = "2026-11-21"
 local validEquipSlotsClassic = {"INVTYPE_HEAD", "INVTYPE_NECK", "INVTYPE_SHOULDER", "INVTYPE_CLOAK", "INVTYPE_CHEST", "INVTYPE_WRIST", "INVTYPE_HAND", "INVTYPE_WAIST", "INVTYPE_LEGS", "INVTYPE_FEET", "INVTYPE_FINGER", "INVTYPE_TRINKET", "INVTYPE_WEAPON", "INVTYPE_2HWEAPON", "INVTYPE_WEAPONMAINHAND", "INVTYPE_HOLDABLE", "INVTYPE_RANGED", "INVTYPE_THROWN", "INVTYPE_SHIELD", "INVTYPE_RELIC",}
@@ -26,6 +26,10 @@ local function RefreshGuideItems()
 		field[3].guideItemID = itemId
 		field[3]:Refresh()
 	end
+end
+
+function SpecBisTooltip:RefreshGuideItems()
+	RefreshGuideItems()
 end
 local function ShowMinimapButtonDefault()
 	return SpecBisTooltip:GetWoWBuild() ~= "RETAIL"
@@ -197,7 +201,7 @@ local function AddCustomSlot(invType, key, guideText, guideItemID)
 	local source = SpecBisTooltip:GV(SBTTABPC, key .. "_SOURCE", "")
 	if source == nil then source = "" end
 	sbt_settings:AddEditbox({
-		["label"] = SpecBisTooltip:Trans("LID_SOURCE"),
+		["label"] = "LID_SOURCE",
 		["search"] = key .. "_SOURCE",
 		["value"] = tostring(source),
 		["func"] = function(value)
@@ -207,20 +211,39 @@ local function AddCustomSlot(invType, key, guideText, guideItemID)
 	})
 end
 
+local function ShowWhatsNewSafe()
+	if InCombatLockdown() then
+		SpecBisTooltip:After(3, ShowWhatsNewSafe, "WhatsNewCombat")
+		return
+	end
+
+	if SpecBisTooltip.WhatsNew then SpecBisTooltip.WhatsNew:ShowIfNew() end
+end
+
 function SpecBisTooltip:ToggleSettings()
 	if sbt_settings then sbt_settings:Toggle() end
 end
 
 function SpecBisTooltip:InitSettings()
 	ApplyDefaults()
+	if SpecBisTooltip.GetDesign == nil then
+		SpecBisTooltip:InitAddonDesign({
+			["getDB"] = function() return SBTTAB end,
+			["key"] = "DESIGN",
+			["default"] = "modern"
+		})
+	end
+
 	sbt_settings = SpecBisTooltip:CreateUIWindow({
 		["name"] = "SpecBisTooltipSettings",
 		["pTab"] = {"CENTER"},
-		["width"] = SpecBisTooltip:GV(SBTTAB, "WINDOWWIDTH", DEFAULT_WIDTH),
+		["width"] = math.max(MIN_WIDTH, SpecBisTooltip:GV(SBTTAB, "WINDOWWIDTH", DEFAULT_WIDTH)),
 		["height"] = SpecBisTooltip:GV(SBTTAB, "WINDOWHEIGHT", DEFAULT_HEIGHT),
-		["minWidth"] = 360,
-		["minHeight"] = 240,
-		["navigation"] = true,
+		["minWidth"] = MIN_WIDTH,
+		["minHeight"] = 300,
+		["navigation"] = "pages",
+		["navWidth"] = 192,
+		["design"] = SpecBisTooltip:GetDesign(),
 		["onResize"] = function(width, height)
 			SpecBisTooltip:SV(SBTTAB, "WINDOWWIDTH", width)
 			SpecBisTooltip:SV(SBTTAB, "WINDOWHEIGHT", height)
@@ -243,34 +266,36 @@ function SpecBisTooltip:InitSettings()
 	sbt_settings:AddSearch()
 	sbt_settings:AddDiscordFooter("https://discord.gg/SvfCbfZDKp")
 	sbt_settings:AddCategory({
-		["label"] = "LID_GENERAL",
-		["search"] = "GENERAL",
-		["key"] = "GENERAL"
-	})
-
-	SpecBisTooltip.WhatsNew:AddSettingsCheckbox(sbt_settings, WHATSNEW_SINCE)
-
-	AddCheckbox("SHOWMINIMAPBUTTON", ShowMinimapButtonDefault(), function(value)
-		if value then
-			SpecBisTooltip:ShowMMBtn("SpecBisTooltip")
-		else
-			SpecBisTooltip:HideMMBtn("SpecBisTooltip")
-		end
-	end)
-
-	sbt_settings:AddCategory({
 		["label"] = "LID_TOOLTIP",
 		["search"] = "TOOLTIP",
-		["key"] = "TOOLTIP"
+		["key"] = "TOOLTIP",
+		["level"] = 1,
+		["navIcon"] = "Interface\\Icons\\INV_Misc_Note_02",
+		["navSection"] = "LID_NAV_TOOLTIPS"
 	})
 
 	AddCheckbox("SMALLERTOOLTIP", false)
 	AddCheckbox("SHOWPREBIS", true)
+	AddCheckbox("SHOWNOTBIS", false)
+	sbt_settings:AddCategory({
+		["label"] = "LID_OTHERSPECS",
+		["search"] = "OTHERSPECS OTHERCLASSES",
+		["key"] = "TOOLTIP_OTHERS",
+		["level"] = 2
+	})
+
 	AddCheckbox("SHOWOTHERSPECS", true)
 	AddCheckbox("SHOWOTHERCLASSES", false)
-	AddCheckbox("SHOWNOTBIS", false)
 	if SpecBisTooltip:GetBisPool() == "RETAIL" then
-		AddCheckbox("SHOWCATALYST", true)
+		sbt_settings:AddCategory({
+			["label"] = "LID_PREFERREDCONTENT",
+			["search"] = "PREFERREDCONTENT CATALYST",
+			["key"] = "CONTENT",
+			["level"] = 1,
+			["navIcon"] = "Interface\\Icons\\Achievement_Boss_CThun",
+			["navSection"] = "LID_NAV_FEATURES"
+		})
+
 		sbt_settings:AddDropdown({
 			["label"] = "LID_PREFERREDCONTENT",
 			["search"] = "PREFERREDCONTENT",
@@ -291,7 +316,18 @@ function SpecBisTooltip:InitSettings()
 			},
 			["func"] = function(value) SpecBisTooltip:SV(SBTTAB, "PREFERREDCONTENT", value) end
 		})
+
+		AddCheckbox("SHOWCATALYST", true)
 	else
+		sbt_settings:AddCategory({
+			["label"] = "LID_CURRENTPHASE",
+			["search"] = "CURRENTPHASE PHASE FERAL",
+			["key"] = "PHASE",
+			["level"] = 1,
+			["navIcon"] = "Interface\\Icons\\INV_Misc_PocketWatch_01",
+			["navSection"] = "LID_NAV_FEATURES"
+		})
+
 		local phaseKey = SpecBisTooltip:GetPhaseSettingKey()
 		local phaseChoices = {
 			{
@@ -348,7 +384,9 @@ function SpecBisTooltip:InitSettings()
 		["label"] = "LID_CUSTOMBISIDS",
 		["search"] = "CUSTOMBISIDS",
 		["key"] = "CUSTOMBISIDS",
-		["collapsed"] = true
+		["level"] = 1,
+		["navIcon"] = "Interface\\Icons\\INV_Misc_Gear_01",
+		["navSection"] = "LID_NAV_FEATURES"
 	})
 
 	for _, slot in ipairs(GetCustomSlots()) do
@@ -356,6 +394,27 @@ function SpecBisTooltip:InitSettings()
 		AddCustomSlot(slot[1], slot[2], guideText, itemId)
 	end
 
+	sbt_settings:AddCategory({
+		["label"] = "LID_GENERAL",
+		["search"] = "GENERAL",
+		["key"] = "GENERAL",
+		["level"] = 1,
+		["navIcon"] = "Interface\\Icons\\Trade_Engineering",
+		["navSection"] = "LID_NAV_ADDON"
+	})
+
+	sbt_settings:AddAddonGeneralSettings({
+		["getDB"] = function() return SBTTAB end,
+		["designAdded"] = "2026-12-28",
+		["mmBtnName"] = "SpecBisTooltip",
+		["mmBtnKey"] = "SHOWMINIMAPBUTTON",
+		["mmBtnDefault"] = ShowMinimapButtonDefault(),
+		["compKey"] = "ADDONCOMPARTMENT",
+		["compAdded"] = "2026-12-28",
+		["whatsNew"] = SpecBisTooltip.WhatsNew,
+		["whatsNewAdded"] = WHATSNEW_SINCE
+	})
+
 	sbt_settings:ResumeLayout()
-	SpecBisTooltip:After(3, function() SpecBisTooltip.WhatsNew:ShowIfNew() end, "WhatsNew")
+	SpecBisTooltip:After(3, ShowWhatsNewSafe, "WhatsNew")
 end

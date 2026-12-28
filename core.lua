@@ -893,6 +893,20 @@ SBTSetup:SetScript("OnEvent", function(self, event, ...)
 		SBTTABPC = SBTTABPC or {}
 		SpecBisTooltip:SetDbTab(SBTTAB)
 		SpecBisTooltip:SetVersion()
+		SpecBisTooltip:InitLanguage({
+			["getDB"] = function() return SBTTAB end,
+			["key"] = "LANGUAGE",
+			["onChange"] = function()
+				if SpecBisTooltip.RefreshGuideItems then SpecBisTooltip:RefreshGuideItems() end
+			end
+		})
+
+		SpecBisTooltip:InitAddonDesign({
+			["getDB"] = function() return SBTTAB end,
+			["key"] = "DESIGN",
+			["default"] = "modern"
+		})
+
 		local function OnSlash(args)
 			if type(args) == "string" and string.lower(strtrim(args)) == "debug" then
 				SpecBisTooltip:ToggleDebug()
@@ -917,7 +931,8 @@ SBTSetup:SetScript("OnEvent", function(self, event, ...)
 				SpecBisTooltip:HideMMBtn("SpecBisTooltip")
 				SpecBisTooltip:MSG("Minimap Button is now hidden.")
 			end,
-			["dbkey"] = "SHOWMINIMAPBUTTON"
+			["dbkey"] = "SHOWMINIMAPBUTTON",
+			["addoncompEnabled"] = SpecBisTooltip:GV(SBTTAB, "ADDONCOMPARTMENT", true)
 		})
 
 		SpecBisTooltip:After(1, function()

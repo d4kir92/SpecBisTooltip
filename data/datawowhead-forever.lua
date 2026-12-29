@@ -8,7 +8,7 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
     SpecBisTooltip.LivePhase = 1
 end
 
--- DATA FROM BIS,PVE,P1: 20.12.2026
+-- DATA FROM BIS,PVE,P1: 29.12.2026
 if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
     BIS["CLASSIC"] = {}
     BIS["CLASSIC"]["DRUID"] = {}
@@ -100,17 +100,17 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
     BIS["CLASSIC"]["HUNTER"][1] = {
         ["BIS,PVE,P1"] = {
             [280898] = {"quest;reward=98970", "INVTYPE_HEAD"},
-            [18404] = {"quest;reward=7491", "INVTYPE_NECK"},
+            [279498] = {"unknown=unknown", "INVTYPE_NECK"},
             [280897] = {"unknown=unknown", "INVTYPE_SHOULDER"},
             [280896] = {"unknown=unknown", "INVTYPE_CHEST"},
             [278308] = {"npc;drop=249787", "INVTYPE_WAIST"},
             [278436] = {"npc;drop=250075", "INVTYPE_LEGS"},
             [280894] = {"unknown=unknown", "INVTYPE_FEET"},
-            [278499] = {"npc;drop=257638", "INVTYPE_WRIST"},
+            [278977] = {"unknown=unknown", "INVTYPE_WRIST"},
             [280893] = {"unknown=unknown", "INVTYPE_HAND"},
             [278433] = {"npc;drop=250075", "INVTYPE_FINGER"},
-            [19325] = {"npc;sold=13217", "INVTYPE_FINGER"},
-            [16022] = {"spell;created=19830", "INVTYPE_TRINKET"},
+            [280212] = {"unknown=unknown", "INVTYPE_FINGER"},
+            [22321] = {"npc;drop=9568", "INVTYPE_TRINKET"},
             [13965] = {"quest;reward=5102", "INVTYPE_TRINKET"},
             [278962] = {"npc;drop=259904", "INVTYPE_CLOAK"},
             [278669] = {"npc;drop=259904", "INVTYPE_2HWEAPON"},
@@ -135,7 +135,7 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
             [22321] = {"npc;drop=9568", "INVTYPE_TRINKET"},
             [278962] = {"npc;drop=259904", "INVTYPE_CLOAK"},
             [278669] = {"npc;drop=259904", "INVTYPE_2HWEAPON"},
-            [278219] = {"npc;drop=257638", "INVTYPE_RANGED"},
+            [278957] = {"object;contained=651023", "INVTYPE_RANGEDRIGHT"},
         },
     }
 
@@ -228,23 +228,23 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
     BIS["CLASSIC"]["PALADIN"] = {}
     BIS["CLASSIC"]["PALADIN"][1] = {
         ["BIS,PVE,P1"] = {
-            [226981] = {"npc;sold=230319", "INVTYPE_HEAD"},
-            [278453] = {"npc;drop=250077", "INVTYPE_NECK"},
-            [280935] = {"unknown=unknown", "INVTYPE_SHOULDER"},
-            [280934] = {"unknown=unknown", "INVTYPE_CHEST"},
-            [278272] = {"npc;drop=257638", "INVTYPE_WAIST"},
-            [280933] = {"unknown=unknown", "INVTYPE_LEGS"},
-            [280932] = {"unknown=unknown", "INVTYPE_FEET"},
+            [278247] = {"npc;drop=250076", "INVTYPE_HEAD"},
+            [278913] = {"unknown=unknown", "INVTYPE_NECK"},
+            [278263] = {"npc;drop=250081", "INVTYPE_SHOULDER"},
+            [278422] = {"npc;drop=250070", "INVTYPE_CHEST"},
+            [278392] = {"npc;drop=250085", "INVTYPE_WAIST"},
+            [278967] = {"npc;drop=259906", "INVTYPE_LEGS"},
+            [279496] = {"npc;drop=259902", "INVTYPE_FEET"},
             [278321] = {"npc;drop=253861", "INVTYPE_WRIST"},
-            [274250] = {"unknown=unknown", "INVTYPE_HAND"},
+            [278407] = {"npc;drop=250085", "INVTYPE_HAND"},
             [280213] = {"npc;drop=250079", "INVTYPE_FINGER"},
-            [275983] = {"unknown=unknown", "INVTYPE_FINGER"},
-            [272439] = {"unknown=unknown", "INVTYPE_TRINKET"},
+            [278498] = {"unknown=unknown", "INVTYPE_FINGER"},
+            [11832] = {"npc;drop=9156", "INVTYPE_TRINKET"},
             [18472] = {"quest;reward=7501", "INVTYPE_TRINKET"},
             [18510] = {"spell;created=22927", "INVTYPE_CLOAK"},
-            [278551] = {"npc;drop=10184", "INVTYPE_WEAPONMAINHAND"},
+            [278985] = {"npc;drop=259913", "INVTYPE_WEAPONMAINHAND"},
             [279262] = {"spell;created=1306536", "INVTYPE_SHIELD"},
-            [279248] = {"spell;created=1306522", "INVTYPE_RELIC"},
+            [272436] = {"npc;sold=227853", "INVTYPE_RELIC"},
         },
     }
 
@@ -360,23 +360,23 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
     BIS["CLASSIC"]["ROGUE"] = {}
     BIS["CLASSIC"]["ROGUE"][1] = {
         ["BIS,PVE,P1"] = {
-            [226829] = {"npc;sold=230319", "INVTYPE_HEAD"},
-            [15411] = {"quest;reward=5944", "INVTYPE_NECK"},
-            [15058] = {"spell;created=19090", "INVTYPE_SHOULDER"},
-            [15056] = {"spell;created=19079", "INVTYPE_CHEST"},
-            [272395] = {"npc;sold=227853", "INVTYPE_WAIST"},
-            [226827] = {"npc;sold=230319", "INVTYPE_LEGS"},
-            [226831] = {"npc;sold=230319", "INVTYPE_FEET"},
-            [226830] = {"quest;reward=84152", "INVTYPE_WRIST"},
-            [21278] = {"spell;created=26279", "INVTYPE_HAND"},
-            [19325] = {"npc;sold=13217", "INVTYPE_FINGER"},
-            [272408] = {"npc;sold=227853", "INVTYPE_FINGER"},
-            [11815] = {"npc;drop=9019", "INVTYPE_TRINKET"},
+            [278488] = {"unknown=unknown", "INVTYPE_HEAD"},
+            [279498] = {"unknown=unknown", "INVTYPE_NECK"},
+            [280876] = {"unknown=unknown", "INVTYPE_SHOULDER"},
+            [280879] = {"unknown=unknown", "INVTYPE_CHEST"},
+            [278308] = {"npc;drop=249787", "INVTYPE_WAIST"},
+            [280872] = {"unknown=unknown", "INVTYPE_LEGS"},
+            [280878] = {"unknown=unknown", "INVTYPE_FEET"},
+            [278977] = {"unknown=unknown", "INVTYPE_WRIST"},
+            [280875] = {"unknown=unknown", "INVTYPE_HAND"},
+            [280212] = {"unknown=unknown", "INVTYPE_FINGER"},
+            [278945] = {"object;contained=665113", "INVTYPE_FINGER"},
             [22321] = {"npc;drop=9568", "INVTYPE_TRINKET"},
-            [272414] = {"npc;sold=227853", "INVTYPE_CLOAK"},
+            [19289] = {"quest;reward=7929", "INVTYPE_TRINKET"},
+            [18204] = {"npc;drop=12397", "INVTYPE_CLOAK"},
+            [278461] = {"object;contained=673725", "INVTYPE_WEAPON"},
             [12590] = {"npc;drop=10429", "INVTYPE_WEAPON"},
-            [18392] = {"npc;drop=11486", "INVTYPE_WEAPONOFFHAND"},
-            [18323] = {"npc;drop=11490", "INVTYPE_RANGED"},
+            [278260] = {"npc;drop=250081", "INVTYPE_THROWN"},
         },
     }
 
@@ -404,23 +404,23 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
 
     BIS["CLASSIC"]["ROGUE"][3] = {
         ["BIS,PVE,P1"] = {
-            [226829] = {"npc;sold=230319", "INVTYPE_HEAD"},
-            [15411] = {"quest;reward=5944", "INVTYPE_NECK"},
-            [226826] = {"npc;sold=230319", "INVTYPE_SHOULDER"},
-            [252483] = {"spell;created=1255015", "INVTYPE_CHEST"},
-            [272395] = {"npc;sold=227853", "INVTYPE_WAIST"},
-            [15062] = {"spell;created=19097", "INVTYPE_LEGS"},
-            [226831] = {"npc;sold=230319", "INVTYPE_FEET"},
-            [226830] = {"quest;reward=84152", "INVTYPE_WRIST"},
-            [15063] = {"spell;created=19084", "INVTYPE_HAND"},
-            [19325] = {"npc;sold=13217", "INVTYPE_FINGER"},
-            [272408] = {"npc;sold=227853", "INVTYPE_FINGER"},
-            [260205] = {"quest;reward=89053", "INVTYPE_TRINKET"},
+            [278488] = {"unknown=unknown", "INVTYPE_HEAD"},
+            [18205] = {"npc;drop=10184", "INVTYPE_NECK"},
+            [280876] = {"unknown=unknown", "INVTYPE_SHOULDER"},
+            [280879] = {"unknown=unknown", "INVTYPE_CHEST"},
+            [278308] = {"npc;drop=249787", "INVTYPE_WAIST"},
+            [280872] = {"unknown=unknown", "INVTYPE_LEGS"},
+            [280878] = {"unknown=unknown", "INVTYPE_FEET"},
+            [278977] = {"unknown=unknown", "INVTYPE_WRIST"},
+            [280875] = {"unknown=unknown", "INVTYPE_HAND"},
+            [280212] = {"unknown=unknown", "INVTYPE_FINGER"},
+            [278945] = {"object;contained=665113", "INVTYPE_FINGER"},
             [22321] = {"npc;drop=9568", "INVTYPE_TRINKET"},
-            [272414] = {"npc;sold=227853", "INVTYPE_CLOAK"},
-            [12590] = {"npc;drop=10429", "INVTYPE_WEAPON"},
-            [18392] = {"npc;drop=11486", "INVTYPE_WEAPONOFFHAND"},
-            [2100] = {"npc;drop=203138", "INVTYPE_RANGEDRIGHT"},
+            [19289] = {"quest;reward=7929", "INVTYPE_TRINKET"},
+            [18204] = {"npc;drop=12397", "INVTYPE_CLOAK"},
+            [17068] = {"npc;drop=10184", "INVTYPE_WEAPON"},
+            [18202] = {"npc;drop=6109", "INVTYPE_WEAPONOFFHAND"},
+            [278260] = {"npc;drop=250081", "INVTYPE_THROWN"},
         },
     }
 
@@ -578,12 +578,12 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
         ["BIS,PVE,P1"] = {
             [278488] = {"unknown=unknown", "INVTYPE_HEAD"},
             [279498] = {"unknown=unknown", "INVTYPE_NECK"},
-            [280903] = {"quest;reward=98981", "INVTYPE_SHOULDER"},
+            [278915] = {"npc;drop=259913", "INVTYPE_SHOULDER"},
             [278452] = {"unknown=unknown", "INVTYPE_CHEST"},
             [278308] = {"npc;drop=249787", "INVTYPE_WAIST"},
             [278486] = {"unknown=unknown", "INVTYPE_LEGS"},
-            [280900] = {"unknown=unknown", "INVTYPE_FEET"},
-            [278977] = {"unknown=unknown", "INVTYPE_WRIST"},
+            [278459] = {"npc;drop=250083", "INVTYPE_FEET"},
+            [278948] = {"unknown=unknown", "INVTYPE_WRIST"},
             [278537] = {"npc;drop=257638", "INVTYPE_HAND"},
             [280212] = {"unknown=unknown", "INVTYPE_FINGER"},
             [278311] = {"npc;drop=249787", "INVTYPE_FINGER"},
@@ -591,20 +591,20 @@ if SpecBisTooltip:GetBisPool() == "CLASSIC" and SpecBisTooltip:IsForever() then
             [22321] = {"npc;drop=9568", "INVTYPE_TRINKET"},
             [18204] = {"npc;drop=12397", "INVTYPE_CLOAK"},
             [17068] = {"npc;drop=10184", "INVTYPE_WEAPON"},
-            [278224] = {"npc;drop=250074", "INVTYPE_WEAPON"},
+            [276786] = {"quest;reward=97273", "INVTYPE_WEAPON"},
             [278666] = {"npc;drop=259867", "INVTYPE_RANGED"},
         },
     }
 
     BIS["CLASSIC"]["WARRIOR"][3] = {
         ["BIS,PVE,P1"] = {
-            [280910] = {"quest;reward=98969", "INVTYPE_HEAD"},
+            [278315] = {"npc;drop=253861", "INVTYPE_HEAD"},
             [278475] = {"object;contained=673725", "INVTYPE_NECK"},
-            [280909] = {"quest;reward=98981", "INVTYPE_SHOULDER"},
+            [278297] = {"npc;drop=257638", "INVTYPE_SHOULDER"},
             [280902] = {"unknown=unknown", "INVTYPE_CHEST"},
             [278303] = {"npc;drop=249787", "INVTYPE_WAIST"},
-            [280907] = {"unknown=unknown", "INVTYPE_LEGS"},
-            [280906] = {"unknown=unknown", "INVTYPE_FEET"},
+            [278486] = {"unknown=unknown", "INVTYPE_LEGS"},
+            [278961] = {"npc;drop=259904", "INVTYPE_FEET"},
             [278549] = {"npc;drop=10184", "INVTYPE_WRIST"},
             [280899] = {"unknown=unknown", "INVTYPE_HAND"},
             [278426] = {"npc;drop=250070", "INVTYPE_FINGER"},
